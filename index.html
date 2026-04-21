@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing Studio Uber — Interactive Demos</title>
+  <style>
+    :root {
+      --primary: #8B5CF6;
+      --primary-dark: #7C6BC4;
+      --primary-light: #EDE9FE;
+      --primary-bg: #F8F7FF;
+      --text: #1F1F1F;
+      --text-secondary: #6B7280;
+      --text-muted: #9CA3AF;
+      --border: #E5E7EB;
+      --card-bg: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--primary-bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+    header {
+      margin-bottom: 48px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary-dark);
+      background: var(--primary-light);
+      padding: 6px 12px;
+      border-radius: 14px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0 0 12px 0;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+    .subtitle {
+      font-size: 18px;
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 640px;
+      text-wrap: balance;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border-color: var(--primary);
+    }
+    .card-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+    .card-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .card-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin: 0;
+      text-wrap: balance;
+    }
+    .card-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary-dark);
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Prototype Suite</span>
+      <h1>Marketing Studio Uber — Interactive Demos</h1>
+      <p class="subtitle">Four standalone prototypes exploring information architecture, editing workflows, and AI-assisted content patterns. Each demo runs in the browser with full interactivity.</p>
+    </header>
+
+    <div class="grid">
+      <a class="card" href="./marketing-studio-uber.html">
+        <div class="card-icon">M</div>
+        <h2 class="card-title">Marketing Studio Uber</h2>
+        <p class="card-desc">Main application shell with projects, campaigns, and AI-assisted editing.</p>
+        <span class="card-link">Open demo →</span>
+      </a>
+
+      <a class="card" href="./ia-views-matrix.html">
+        <div class="card-icon">IA</div>
+        <h2 class="card-title">IA Views Matrix</h2>
+        <p class="card-desc">Information architecture matrix — explores view combinations across roles and contexts.</p>
+        <span class="card-link">Open demo →</span>
+      </a>
+
+      <a class="card" href="./edit-workflow-components.html">
+        <div class="card-icon">E</div>
+        <h2 class="card-title">Edit Workflow Components</h2>
+        <p class="card-desc">Editing primitives — section markers, AI edits, highlight overlays, and approval states.</p>
+        <span class="card-link">Open demo →</span>
+      </a>
+
+      <a class="card" href="./pattern-wireframes.html">
+        <div class="card-icon">P</div>
+        <h2 class="card-title">Pattern Wireframes</h2>
+        <p class="card-desc">Lo-fi wireframes for the core patterns — layouts, flows, and interaction states.</p>
+        <span class="card-link">Open demo →</span>
+      </a>
+    </div>
+
+    <footer>
+      Built with React, TypeScript, and Vite. Each demo is a single self-contained HTML file.
+    </footer>
+  </div>
+</body>
+</html>
